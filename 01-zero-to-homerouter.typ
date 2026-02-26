@@ -29,6 +29,7 @@
   Also please make sure you have *putty* installed
 
   The slide sources are available at github.com/uocsclub/zero-to-homerouter
+
   This PDF is available at https://talks.uocsclub.net
 ]
 
